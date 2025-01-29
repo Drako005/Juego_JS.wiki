@@ -9,5 +9,5 @@ It was 2 and a half months long, and it demandend us to improve our HTML/CSS hab
 
 The game development has finished, but it only supports PC screens or big tablets. It is not functional in mobile devices.
 
-### Thanks for palying our game, enjoy! 🙃
+### Thanks for playing our game, enjoy! 🙃
 
